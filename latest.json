@@ -1,0 +1,8 @@
+{
+  "version": "0.6.1",
+  "electron": "45",
+  "file": "selah-0.6.1.bin",
+  "page": "https://github.com/orikal2026/selah/releases/latest",
+  "sha256": "d25aac68a40ff7bb0bf0d95f518c0777081270430c57398759f1f1fdef95e494",
+  "signature": "AawfS7n1ORFfWEhPZm80GDaEsFn5mtieM55FEDHFxqzUg6W355EVb2cO1EmbJU8Lwog+EeKb2N4+4s7BoS5eAw=="
+}
