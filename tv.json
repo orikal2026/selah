@@ -1,7 +1,7 @@
 {
-  "version": "1.3.6",
+  "version": "1.3.7",
   "needs": 1,
-  "file": "selah-tv-1.3.6.js",
-  "sha256": "012825e592f3d7262435559d6be08db53fb4e9575e71b054f6409ccb6f373acb",
-  "signature": "RUpYp5Uj9nm/akF+2SNagG6pd9Fa5qjNSiMs4nRq3IKtjdnfhgRMWW271WefoxPD/qrucFGz9xZFRvdMD9iCBQ=="
+  "file": "selah-tv-1.3.7.js",
+  "sha256": "bb917c60b8e596208320bd97b5e9a717898ec735ffbe6c433c8531cfb81e7e2d",
+  "signature": "XJOghDnx/7azY72gh4YS6tFgHe5QHdp8QGfxHlpwBM7VReweC5CnL5jPldPcUBc/rEgqWm4jxtdeC1+oNebRDA=="
 }
