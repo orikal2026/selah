@@ -1,8 +1,8 @@
 {
-  "version": "1.3.10",
+  "version": "1.3.11",
   "electron": "45",
-  "file": "selah-1.3.10.bin",
+  "file": "selah-1.3.11.bin",
   "page": "https://github.com/orikal2026/selah/releases/latest",
-  "sha256": "994be78c812c0cdd684be2de6072d1f586b20d4bf491207ccfae44949f1f11b5",
-  "signature": "qKRitBbPMUwn+qExyxh2t00R8jgUOgfikAJrSJ4iO3jiovHmumJbnJeMk6NFH/lowpy9Z2mgIoBWrEufT0FvAA=="
+  "sha256": "bd68120f8818ca9b9198abbb7d4d8691ef2f1653b11a1bc0c0aaf19ce8936778",
+  "signature": "gvhtWtiMkLCwmg2L2ijYvkAMid1adtt9O0xEBV+6YSf7C4b1FueT1JXuT8a0jt8Atm+55SPGzjreSSBIhI9aDA=="
 }
